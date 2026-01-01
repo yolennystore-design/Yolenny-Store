@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <h1>📦 Sistema de Inventario</h1>
+</header>
+<nav>
+    <button onclick="mostrarSeccion('clientes')">Clientes</button>
+    <button onclick="mostrarSeccion('productos')">Productos</button>
+    <button onclick="mostrarSeccion('ventas')">Ventas</button>
+</nav>
+<main>
+    <section id="clientes" class="seccion">
+        <h2>👤 Clientes</h2>
+        <p>Aquí verás tus clientes.</p>
+    </section>
+    <section id="productos" class="seccion oculto">
+        <h2>📦 Productos</h2>
+        <p>Aquí verás tu inventario.</p>
+    </section>
+    <section id="ventas" class="seccion oculto">
+        <h2>💰 Ventas</h2>
+        <p>Aquí verás tus ventas.</p>
+    </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
